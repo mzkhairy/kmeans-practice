@@ -45,7 +45,7 @@ Jika Anda ingin menjalankan tanpa Docker (menggunakan Python di laptop):
 Buat Virtual Environment:
 python3 -m venv venv
 source venv/bin/activate  # Mac/Linux
-# atau
+atau
 venv\Scripts\activate     # Windows
 
 Install Library:
@@ -56,7 +56,11 @@ python main.py
 
 Hasil Analisis
 Berdasarkan hasil clustering, ditemukan 4 segmen pelanggan utama:
+
 The Champions: Pelanggan paling aktif login, belanja banyak, dan jarang komplain. (Target: Retensi).
+
 High-Risk / Churn: Pelanggan yang sering komplain dan melakukan retur barang. Berisiko tinggi meninggalkan platform. (Target: Win-back).
+
 Big Spenders (Efficient Whales): Pelanggan yang jarang membuka aplikasi tetapi sekali belanja nilainya sangat besar. (Target: Layanan Premium).
+
 Engaged Browsers: Pelanggan yang sangat aktif melihat-lihat tapi nilai belanjanya kecil. (Target: Diskon/Upselling).
