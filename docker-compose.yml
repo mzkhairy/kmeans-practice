@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  customer-segmentation:
+    build: .
+    container_name: customer_segmentation_app
+    volumes:
+      # Mapping folder data agar script bisa baca data raw
+      - ./data:/app/data
+      # Mapping folder outputs agar hasil laporan muncul di laptop kita
+      - ./outputs:/app/outputs
+    # (Opsional) Jika ingin melihat log langsung
+    tty: true

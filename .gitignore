@@ -1,0 +1,12 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Data
+data/processed/*
+outputs/*
+
+# Environment
+.env
+venv/
+.DS_Store
